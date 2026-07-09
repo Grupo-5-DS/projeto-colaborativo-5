@@ -1,0 +1,22 @@
+body {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 90%;
+  max-width: 420px;
+  padding: 32px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.login-card input {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 12px;
+  font-size: 16px;
+}
